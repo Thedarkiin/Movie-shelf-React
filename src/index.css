@@ -1,0 +1,202 @@
+:root {
+  --primary: #e50914;      /* Rouge Netflix */
+  --bg-dark: #141414;      /* Fond noir */
+  --bg-card: #2f2f2f;      /* Fond des cartes */
+  --text-white: #ffffff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-dark);
+  color: var(--text-white);
+  font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+nav {
+  background-color: black;
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 2px solid var(--primary);
+}
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.nav-link:hover {
+  color: var(--primary);
+}
+
+/* Grille de films */
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Cartes */
+.movie-card {
+  background-color: var(--bg-card);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.movie-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card-info {
+  padding: 10px;
+}
+
+.card-info h3 {
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Boutons */
+.details-btn {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 5px;
+}
+/* --- Style du Formulaire d'Ajout --- */
+.add-movie-form {
+  background-color: var(--bg-card);
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #ccc;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  background-color: #444; /* Fond gris foncé pour les champs */
+  border: 1px solid #555;
+  border-radius: 4px;
+  color: white;
+  font-size: 1rem;
+  box-sizing: border-box; /* Important pour que le padding ne casse pas la largeur */
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary); /* Bordure rouge quand on clique */
+  background-color: #505050;
+}
+/* --- Page Détails --- */
+.movie-details-container {
+  display: flex;
+  gap: 40px;
+  margin-top: 20px;
+  background-color: var(--bg-card);
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.details-poster img {
+  width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.details-info h1 {
+  margin-top: 0;
+  font-size: 2.5rem;
+  color: var(--primary);
+}
+
+.meta-info {
+  display: flex;
+  gap: 20px;
+  margin: 15px 0;
+  color: #ccc;
+  font-size: 1.1rem;
+}
+
+.rating {
+  color: #ffd700; /* Or */
+  font-weight: bold;
+}
+
+.genre-tag {
+  display: inline-block;
+  background-color: #444;
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-right: 10px;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.overview {
+  line-height: 1.6;
+  font-size: 1.1rem;
+  color: #ddd;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-btn:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+/* Version Mobile (Responsive) */
+@media (max-width: 768px) {
+  .movie-details-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .details-poster img {
+    width: 100%;
+    max-width: 300px;
+  }
+}
