@@ -13,7 +13,7 @@ Une application web moderne développée avec **React.js** et **Vite** permettan
 
 * **Core** : React 18, Vite
 * **State Management** : Redux Toolkit
-* **Routing** : React Router Dom
+* **Routing** : React Router Dom 
 * **HTTP Client** : Axios
 * **Style** : CSS3 (Architecture modulaire)
 
@@ -25,3 +25,4 @@ Pour lancer ce projet sur votre machine locale, suivez ces étapes :
 ```bash
 git clone [https://github.com/votre-pseudo/movie-shelf.git](https://github.com/votre-pseudo/movie-shelf.git)
 cd movie-shelf
+ss
