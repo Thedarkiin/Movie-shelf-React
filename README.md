@@ -1,16 +1,27 @@
-# React + Vite
+# 🎬 Movie Shelf - Gestionnaire de Films
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Une application web moderne développée avec **React.js** et **Vite** permettant de découvrir les films populaires et de gérer une liste personnelle. Ce projet utilise l'API **TMDb** pour les données réelles et **Redux** pour la gestion de l'état local.
 
-Currently, two official plugins are available:
+## 🚀 Fonctionnalités
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* **Accueil** : Affichage des tendances actuelles (API TMDb).
+* **Recherche** : Moteur de recherche instantané sans rechargement de page.
+* **Détails** : Fiche complète d'un film (Synopsis, Note, Date).
+* **Ajout Manuel** : Formulaire pour ajouter ses propres films à la liste (Simulation CRUD avec Redux).
 
-## React Compiler
+## 🛠 Technologies Utilisées
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Core** : React 18, Vite
+* **State Management** : Redux Toolkit
+* **Routing** : React Router Dom
+* **HTTP Client** : Axios
+* **Style** : CSS3 (Architecture modulaire)
 
-## Expanding the ESLint configuration
+## 📦 Installation et Démarrage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Pour lancer ce projet sur votre machine locale, suivez ces étapes :
+
+### 1. Cloner le projet
+```bash
+git clone [https://github.com/votre-pseudo/movie-shelf.git](https://github.com/votre-pseudo/movie-shelf.git)
+cd movie-shelf
